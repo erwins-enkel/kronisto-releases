@@ -3,6 +3,14 @@
   <channel>
     <title>Kronisto</title>
     <item>
+      <title>Kronisto 0.14.0</title>
+      <pubDate>Thu, 03 Dec 2026 20:03:11 GMT</pubDate>
+      <sparkle:version>214</sparkle:version>
+      <sparkle:shortVersionString>0.14.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/erwins-enkel/kronisto-releases/releases/download/v0.14.0/Kronisto-0.14.0.zip" type="application/octet-stream" sparkle:edSignature="YqjQvEYt93YAxcNqTtGhqN35oOipXnwLN5nzIuGLrOXvBcTEFlFnxbTL/qHR3EVvSNa5UR+SXtcAnEnjAw+1Ag==" length="27169209"/>
+    </item>
+    <item>
       <title>Kronisto 0.13.1</title>
       <pubDate>Sat, 28 Nov 2026 12:09:12 GMT</pubDate>
       <sparkle:version>208</sparkle:version>
